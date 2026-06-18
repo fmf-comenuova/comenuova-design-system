@@ -1,0 +1,59 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 39, 54, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--cn-space-5);
+  z-index: 1000;
+}
+
+.dialog {
+  background: var(--cn-color-surface);
+  border-radius: var(--cn-radius-lg);
+  box-shadow: var(--cn-shadow-lg);
+  font-family: var(--cn-font-family);
+  width: 100%;
+  max-width: 480px;
+  max-height: 85vh;
+  overflow: auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--cn-space-5) var(--cn-space-5) var(--cn-space-3);
+}
+
+.title {
+  font-weight: var(--cn-font-weight-bold);
+  font-size: var(--cn-font-size-lg);
+  color: var(--cn-color-text);
+}
+
+.close {
+  background: none;
+  border: none;
+  font-size: var(--cn-font-size-xl);
+  line-height: 1;
+  cursor: pointer;
+  color: var(--cn-color-text-muted);
+}
+.close:hover { color: var(--cn-color-secondary); }
+
+.body {
+  padding: 0 var(--cn-space-5) var(--cn-space-5);
+  font-weight: var(--cn-font-weight-light);
+  line-height: var(--cn-line-height-relaxed);
+  color: var(--cn-color-text);
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--cn-space-3);
+  padding: var(--cn-space-4) var(--cn-space-5);
+  border-top: 1px solid var(--cn-color-border);
+}

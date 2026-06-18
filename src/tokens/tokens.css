@@ -1,0 +1,90 @@
+/* ------------------------------------------------------------------ *
+ * Come Nuova — Design Tokens
+ * Derived from comenuova brand identity guidelines v1.1 (May 2024)
+ * ------------------------------------------------------------------ */
+
+:root {
+  /* --- Brand color palette --------------------------------------- */
+  /* Primary — "petrol dark blue" (Pantone 654 C) */
+  --cn-color-primary: #24465c;
+  --cn-color-primary-hover: #1b3548;
+  --cn-color-primary-active: #142736;
+  --cn-color-primary-soft: #d3dbe1; /* tint for surfaces/borders on light bg */
+
+  /* Secondary — light red, used for highlights (Pantone 178 C) */
+  --cn-color-secondary: #e86664;
+  --cn-color-secondary-hover: #d8504e;
+  --cn-color-secondary-active: #c43f3d;
+  --cn-color-secondary-soft: #f9dedd;
+
+  /* Background — "concrete grey" (Pantone Warm Gray 1 C) */
+  --cn-color-background: #e4e2db;
+  --cn-color-surface: #ffffff;
+  --cn-color-surface-muted: #efeee9;
+
+  /* Neutrals */
+  --cn-color-black: #1a1a1a;
+  --cn-color-white: #ffffff;
+  --cn-color-text: #24465c; /* type on light backgrounds */
+  --cn-color-text-muted: #5c7382;
+  --cn-color-text-inverse: #ffffff;
+  --cn-color-border: #c9cdc8;
+
+  /* Semantic */
+  --cn-color-danger: #c43f3d;
+  --cn-color-success: #3f7d5a;
+  --cn-color-focus-ring: #e86664;
+
+  /* --- Typography ------------------------------------------------- */
+  /* Brand face is Adelle (slab serif, commercial). Roboto Slab is the
+     bundled free fallback so previews render on-brand without a license.
+     Drop licensed Adelle web fonts in and it takes precedence. */
+  --cn-font-family: "Adelle", "Roboto Slab", Georgia, "Times New Roman", serif;
+  --cn-font-family-mono: ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* Weights — guidelines: title=Bold, subtitle=Regular, body=Light */
+  --cn-font-weight-light: 300;
+  --cn-font-weight-regular: 400;
+  --cn-font-weight-semibold: 600;
+  --cn-font-weight-bold: 700;
+
+  /* Type scale */
+  --cn-font-size-xs: 0.75rem;   /* 12px */
+  --cn-font-size-sm: 0.875rem;  /* 14px */
+  --cn-font-size-md: 1rem;      /* 16px */
+  --cn-font-size-lg: 1.25rem;   /* 20px */
+  --cn-font-size-xl: 1.625rem;  /* 26px */
+  --cn-font-size-2xl: 2.25rem;  /* 36px */
+  --cn-font-size-3xl: 3rem;     /* 48px */
+
+  --cn-line-height-tight: 1.15;
+  --cn-line-height-normal: 1.5;
+  --cn-line-height-relaxed: 1.7;
+
+  --cn-letter-spacing-tight: -0.01em;
+  --cn-letter-spacing-normal: 0;
+
+  /* --- Spacing scale (4px base) ---------------------------------- */
+  --cn-space-1: 0.25rem;
+  --cn-space-2: 0.5rem;
+  --cn-space-3: 0.75rem;
+  --cn-space-4: 1rem;
+  --cn-space-5: 1.5rem;
+  --cn-space-6: 2rem;
+  --cn-space-7: 3rem;
+  --cn-space-8: 4rem;
+
+  /* --- Radius ----------------------------------------------------- */
+  --cn-radius-sm: 2px;
+  --cn-radius-md: 6px;
+  --cn-radius-lg: 12px;
+  --cn-radius-pill: 999px;
+
+  /* --- Elevation -------------------------------------------------- */
+  --cn-shadow-sm: 0 1px 2px rgba(36, 70, 92, 0.08);
+  --cn-shadow-md: 0 4px 12px rgba(36, 70, 92, 0.12);
+  --cn-shadow-lg: 0 12px 32px rgba(36, 70, 92, 0.18);
+
+  /* --- Motion ----------------------------------------------------- */
+  --cn-transition: 150ms ease;
+}

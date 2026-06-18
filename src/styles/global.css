@@ -1,0 +1,14 @@
+/* Bundled free slab-serif fallback (Roboto Slab) — stands in for Adelle.
+   Replace with licensed Adelle web fonts to render the true brand face. */
+@import "@fontsource/roboto-slab/300.css";
+@import "@fontsource/roboto-slab/400.css";
+@import "@fontsource/roboto-slab/600.css";
+@import "@fontsource/roboto-slab/700.css";
+
+@import "../tokens/tokens.css";
+
+body {
+  font-family: var(--cn-font-family);
+  color: var(--cn-color-text);
+  background: var(--cn-color-background);
+}
