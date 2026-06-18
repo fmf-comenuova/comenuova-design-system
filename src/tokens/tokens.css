@@ -39,7 +39,7 @@
   /* Brand face is Adelle (slab serif, commercial). Roboto Slab is the
      bundled free fallback so previews render on-brand without a license.
      Drop licensed Adelle web fonts in and it takes precedence. */
-  --cn-font-family: "Adelle", "Roboto Slab", Georgia, "Times New Roman", serif;
+  --cn-font-family: "Inter", "Neue Haas Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --cn-font-family-mono: ui-monospace, "SFMono-Regular", Menlo, monospace;
 
   /* Weights — guidelines: title=Bold, subtitle=Regular, body=Light */
